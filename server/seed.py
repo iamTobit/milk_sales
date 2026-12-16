@@ -5,7 +5,7 @@ from datetime import datetime, timedelta
 from decimal import Decimal
 
 from app import app
-from models import db, Customer, Sale
+from models import db, Customer, Sale, Payment, DailyStock
 
 
 CUSTOMERS = [
@@ -25,6 +25,8 @@ def seed(reset=False):
         if reset:
             print("Wiping existing data...")
             Sale.query.delete()
+            Payment.query.delete()
+            DailyStock.query.delete()
             Customer.query.delete()
             db.session.commit()
 

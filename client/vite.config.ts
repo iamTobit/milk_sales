@@ -14,7 +14,7 @@ export default defineConfig({
     tsConfigPaths({ projects: ["./tsconfig.json"] }),
     tailwindcss(),
     tanstackStart(),
-    nitro({ preset: "render-com" }),
+    nitro({ preset: "node-server" }),
     viteReact(),
   ],
 });
